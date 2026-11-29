@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domain Intelligence | SHADOWTRACE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-body">
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <a href="index.html" class="brand">
+            <span class="brand-symbol">◈</span>
+            <span><strong>SHADOWTRACE</strong><small>INTELLIGENCE SYSTEM</small></span>
+        </a>
+
+        <p class="side-label">MAIN MENU</p>
+        <a href="dashboard.html" class="side-link">▦ Dashboard</a>
+        <a href="domain.html" class="side-link active">◎ Domain Analysis</a>
+        <a href="ssl.html" class="side-link">◇ SSL Analysis</a>
+        <a href="whois.html" class="side-link">⌕ WHOIS Lookup</a>
+        <a href="ip-intel.html" class="side-link">⌖ IP Intelligence</a>
+        <a href="subdomains.html" class="side-link">⌘ Subdomain Scanner</a>
+        <a href="reverse-dns.html" class="side-link">↗ Reverse DNS</a>
+
+        <p class="side-label">INVESTIGATION</p>
+        <a href="history.html" class="side-link">▤ History</a>
+        <a href="reports.html" class="side-link">▣ PDF Reports</a>
+
+        <div class="sidebar-bottom">
+            <span class="status-dot"></span>
+            INVESTIGATION MODULE
+            <a href="index.html">← Back to Home</a>
+        </div>
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dash-header">
+            <div>
+                <p class="section-label">INVESTIGATION / DOMAIN INTELLIGENCE</p>
+                <h1>Domain Analysis</h1>
+                <p class="dash-subtitle">Analyze publicly available domain and DNS information.</p>
+            </div>
+            <div class="system-status">
+                <span class="status-dot"></span>
+                MODULE READY
+            </div>
+        </header>
+
+        <section class="module-intro-panel">
+            <div class="module-large-icon">◎</div>
+            <div>
+                <span class="section-label">DOMAIN INTELLIGENCE ENGINE</span>
+                <h2>DOMAIN INVESTIGATION</h2>
+                <p>Enter a public domain to begin your investigation.</p>
+            </div>
+        </section>
+
+        <section class="analysis-panel">
+            <div class="panel-heading">
+                <h2>Target Domain</h2>
+                <span>INPUT / 01</span>
+            </div>
+
+            <label for="domainInput">DOMAIN NAME</label>
+            <div class="domain-input-row">
+                <input id="domainInput" type="text"
+                    placeholder="example.com"
+                    autocomplete="off">
+                <button id="analyzeBtn" class="primary-button">
+                    ANALYZE DOMAIN →
+                </button>
+            </div>
+            <p class="input-hint">Enter a public domain name, without https:// or a page path.</p>
+            <p id="domainMessage" class="module-message" aria-live="polite"></p>
+        </section>
+
+        <section class="analysis-panel">
+            <div class="panel-heading">
+                <h2>Investigation Results</h2>
+                <span>OUTPUT / 02</span>
+            </div>
+
+            <div id="domainResults" class="result-grid">
+                <div class="result-card">
+                    <span>TARGET DOMAIN</span>
+                    <strong id="resultDomain">Waiting for input</strong>
+                </div>
+                <div class="result-card">
+                    <span>IP ADDRESS</span>
+                    <strong id="resultIP">—</strong>
+                </div>
+                <div class="result-card">
+                    <span>DNS STATUS</span>
+                    <strong id="resultDNS">Not analyzed</strong>
+                </div>
+                <div class="result-card">
+                    <span>INVESTIGATION</span>
+                    <strong id="resultStatus">Pending</strong>
+                </div>
+            </div>
+
+            <div id="dnsDetails" class="dns-details">
+                DNS records and analysis details will appear here.
+            </div>
+        </section>
+
+        <section class="analysis-panel">
+            <div class="panel-heading">
+                <h2>Evidence & Screenshots</h2>
+                <span>EVIDENCE / 03</span>
+            </div>
+
+            <p class="input-hint">
+                Attach screenshots or images related to this domain investigation.
+            </p>
+
+            <label for="evidenceInput" class="upload-area">
+                <span class="upload-symbol">＋</span>
+                <strong>UPLOAD INVESTIGATION EVIDENCE</strong>
+                <small>Select one or multiple image files</small>
+            </label>
+
+            <input id="evidenceInput" type="file"
+                accept="image/*" multiple hidden>
+
+            <div id="evidencePreview" class="evidence-grid"></div>
+        </section>
+
+        <footer class="dash-footer">
+            SHADOWTRACE OSINT · DOMAIN INTELLIGENCE · 2026–2027
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/domain.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSL Analysis | SHADOWTRACE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-body">
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <a href="index.html" class="brand">
+            <span class="brand-symbol">◈</span>
+            <span><strong>SHADOWTRACE</strong><small>INTELLIGENCE SYSTEM</small></span>
+        </a>
+
+        <p class="side-label">MAIN MENU</p>
+        <a href="dashboard.html" class="side-link">▦ Dashboard</a>
+        <a href="domain.html" class="side-link">◎ Domain Analysis</a>
+        <a href="ssl.html" class="side-link active">◇ SSL Analysis</a>
+        <a href="whois.html" class="side-link">⌕ WHOIS Lookup</a>
+        <a href="ip-intel.html" class="side-link">⌖ IP Intelligence</a>
+        <a href="subdomains.html" class="side-link">⌘ Subdomain Scanner</a>
+        <a href="reverse-dns.html" class="side-link">↗ Reverse DNS</a>
+
+        <p class="side-label">INVESTIGATION</p>
+        <a href="history.html" class="side-link">▤ History</a>
+        <a href="reports.html" class="side-link">▣ PDF Reports</a>
+
+        <div class="sidebar-bottom">
+            <span class="status-dot"></span>
+            SSL INVESTIGATION MODULE
+            <a href="index.html">← Back to Home</a>
+        </div>
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dash-header">
+            <div>
+                <p class="section-label">INVESTIGATION / CERTIFICATE INTELLIGENCE</p>
+                <h1>SSL Certificate Analysis</h1>
+                <p class="dash-subtitle">Inspect public SSL/TLS certificate information.</p>
+            </div>
+            <div class="system-status">
+                <span class="status-dot"></span>
+                MODULE READY
+            </div>
+        </header>
+
+        <section class="module-intro-panel">
+            <div class="module-large-icon">◇</div>
+            <div>
+                <span class="section-label">SSL / TLS INTELLIGENCE ENGINE</span>
+                <h2>CERTIFICATE INVESTIGATION</h2>
+                <p>Examine certificate issuer, validity period and security details.</p>
+            </div>
+        </section>
+
+        <section class="analysis-panel">
+            <div class="panel-heading">
+                <h2>Target Domain</h2>
+                <span>INPUT / 01</span>
+            </div>
+
+            <label for="sslDomain">DOMAIN NAME</label>
+            <div class="domain-input-row">
+                <input id="sslDomain" type="text"
+                    placeholder="example.com"
+                    autocomplete="off">
+                <button id="sslAnalyzeBtn" class="primary-button">
+                    ANALYZE CERTIFICATE →
+                </button>
+            </div>
+
+            <p class="input-hint">Enter a public domain name, e.g. example.com</p>
+            <p id="sslMessage" class="module-message" aria-live="polite"></p>
+        </section>
+
+        <section class="analysis-panel">
+            <div class="panel-heading">
+                <h2>Certificate Overview</h2>
+                <span>OUTPUT / 02</span>
+            </div>
+
+            <div class="result-grid">
+                <div class="result-card">
+                    <span>CERTIFICATE STATUS</span>
+                    <strong id="sslStatus">Pending</strong>
+                </div>
+                <div class="result-card">
+                    <span>ISSUER</span>
+                    <strong id="sslIssuer">—</strong>
+                </div>
+                <div class="result-card">
+                    <span>VALID FROM</span>
+                    <strong id="sslFrom">—</strong>
+                </div>
+                <div class="result-card">
+                    <span>VALID UNTIL</span>
+                    <strong id="sslUntil">—</strong>
+                </div>
+            </div>
+
+            <div class="certificate-details">
+                <h3>Certificate Details</h3>
+                <div class="detail-row">
+                    <span>Subject / Hostname</span>
+                    <strong id="sslSubject">—</strong>
+                </div>
+                <div class="detail-row">
+                    <span>Serial Number</span>
+                    <strong id="sslSerial">—</strong>
+                </div>
+                <div class="detail-row">
+                    <span>Signature Algorithm</span>
+                    <strong id="sslAlgorithm">—</strong>
+                </div>
+                <div class="detail-row">
+                    <span>Protocol</span>
+                    <strong id="sslProtocol">—</strong>
+                </div>
+            </div>
+
+            <div id="sslRawDetails" class="dns-details">
+                Certificate information will appear here after analysis.
+            </div>
+        </section>
+
+        <section class="analysis-panel">
+            <div class="panel-heading">
+                <h2>Evidence & Screenshots</h2>
+                <span>EVIDENCE / 03</span>
+            </div>
+
+            <p class="input-hint">
+                Attach certificate screenshots or investigation evidence.
+            </p>
+
+            <label for="sslEvidence" class="upload-area">
+                <span class="upload-symbol">＋</span>
+                <strong>UPLOAD CERTIFICATE EVIDENCE</strong>
+                <small>Select one or multiple images</small>
+            </label>
+
+            <input id="sslEvidence" type="file" accept="image/*" multiple hidden>
+            <div id="sslEvidencePreview" class="evidence-grid"></div>
+        </section>
+
+        <footer class="dash-footer">
+            SHADOWTRACE OSINT · SSL CERTIFICATE ANALYSIS · 2026–2027
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/ssl.js"></script>
+</body>
+</html>

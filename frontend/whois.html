@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WHOIS Intelligence | SHADOWTRACE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-body">
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <a href="index.html" class="brand">
+            <span class="brand-symbol">◈</span>
+            <span><strong>SHADOWTRACE</strong><small>INTELLIGENCE SYSTEM</small></span>
+        </a>
+
+        <p class="side-label">MAIN MENU</p>
+        <a href="dashboard.html" class="side-link">▦ Dashboard</a>
+        <a href="domain.html" class="side-link">◎ Domain Analysis</a>
+        <a href="ssl.html" class="side-link">◇ SSL Analysis</a>
+        <a href="whois.html" class="side-link active">⌕ WHOIS Lookup</a>
+        <a href="ip-intel.html" class="side-link">⌖ IP Intelligence</a>
+        <a href="subdomains.html" class="side-link">⌘ Subdomain Scanner</a>
+        <a href="reverse-dns.html" class="side-link">↗ Reverse DNS</a>
+
+        <p class="side-label">INVESTIGATION</p>
+        <a href="history.html" class="side-link">▤ History</a>
+        <a href="reports.html" class="side-link">▣ PDF Reports</a>
+
+        <div class="sidebar-bottom">
+            <span class="status-dot"></span>
+            WHOIS INVESTIGATION
+            <a href="index.html">← Back to Home</a>
+        </div>
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dash-header">
+            <div>
+                <p class="section-label">INVESTIGATION / REGISTRATION INTELLIGENCE</p>
+                <h1>WHOIS Lookup</h1>
+                <p class="dash-subtitle">Explore publicly available domain registration records.</p>
+            </div>
+            <div class="system-status">
+                <span class="status-dot"></span>
+                MODULE READY
+            </div>
+        </header>
+
+        <section class="module-intro-panel">
+            <div class="module-large-icon">⌕</div>
+            <div>
+                <span class="section-label">DOMAIN REGISTRATION ENGINE</span>
+                <h2>WHOIS INVESTIGATION</h2>
+                <p>Discover domain ownership-related registration metadata.</p>
+            </div>
+        </section>
+
+        <section class="analysis-panel">
+            <div class="panel-heading">
+                <h2>Target Domain</h2>
+                <span>INPUT / 01</span>
+            </div>
+
+            <label for="whoisDomain">DOMAIN NAME</label>
+            <div class="domain-input-row">
+                <input id="whoisDomain" type="text"
+                    placeholder="example.com">
+                <button id="whoisBtn" class="primary-button">
+                    SEARCH WHOIS →
+                </button>
+            </div>
+            <p class="input-hint">Enter a public domain name.</p>
+            <p id="whoisMessage" class="module-message" aria-live="polite"></p>
+        </section>
+
+        <section class="analysis-panel">
+            <div class="panel-heading">
+                <h2>Registration Information</h2>
+                <span>OUTPUT / 02</span>
+            </div>
+
+            <div class="whois-grid">
+                <div class="result-card">
+                    <span>DOMAIN NAME</span>
+                    <strong id="wDomain">—</strong>
+                </div>
+                <div class="result-card">
+                    <span>REGISTRAR</span>
+                    <strong id="wRegistrar">—</strong>
+                </div>
+                <div class="result-card">
+                    <span>CREATION DATE</span>
+                    <strong id="wCreated">—</strong>
+                </div>
+                <div class="result-card">
+                    <span>EXPIRY DATE</span>
+                    <strong id="wExpiry">—</strong>
+                </div>
+                <div class="result-card">
+                    <span>LAST UPDATED</span>
+                    <strong id="wUpdated">—</strong>
+                </div>
+                <div class="result-card">
+                    <span>DOMAIN STATUS</span>
+                    <strong id="wStatus">—</strong>
+                </div>
+            </div>
+
+            <div class="certificate-details">
+                <h3>Nameserver Information</h3>
+                <div id="wNameservers" class="dns-details">
+                    Nameserver records will appear here.
+                </div>
+            </div>
+
+            <div class="certificate-details">
+                <h3>Raw WHOIS Records</h3>
+                <pre id="wRaw" class="whois-raw">Waiting for investigation...</pre>
+            </div>
+        </section>
+
+        <section class="analysis-panel">
+            <div class="panel-heading">
+                <h2>Evidence & Screenshots</h2>
+                <span>EVIDENCE / 03</span>
+            </div>
+
+            <label for="whoisEvidence" class="upload-area">
+                <span class="upload-symbol">＋</span>
+                <strong>UPLOAD WHOIS EVIDENCE</strong>
+                <small>Select investigation screenshots</small>
+            </label>
+
+            <input id="whoisEvidence" type="file"
+                accept="image/*" multiple hidden>
+
+            <div id="whoisPreview" class="evidence-grid"></div>
+        </section>
+
+        <footer class="dash-footer">
+            SHADOWTRACE OSINT · WHOIS INTELLIGENCE · 2026–2027
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/whois.js"></script>
+</body>
+</html>

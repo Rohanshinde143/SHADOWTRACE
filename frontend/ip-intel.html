@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IP Intelligence | SHADOWTRACE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-body">
+
+<div class="dashboard-layout">
+    <aside class="sidebar">
+        <a href="index.html" class="brand">
+            <span class="brand-symbol">◈</span>
+            <span><strong>SHADOWTRACE</strong><small>INTELLIGENCE SYSTEM</small></span>
+        </a>
+
+        <p class="side-label">MAIN MENU</p>
+        <a href="dashboard.html" class="side-link">▦ Dashboard</a>
+        <a href="domain.html" class="side-link">◎ Domain Analysis</a>
+        <a href="ssl.html" class="side-link">◇ SSL Analysis</a>
+        <a href="whois.html" class="side-link">⌕ WHOIS Lookup</a>
+        <a href="ip-intel.html" class="side-link active">⌖ IP Intelligence</a>
+        <a href="subdomains.html" class="side-link">⌘ Subdomain Scanner</a>
+        <a href="reverse-dns.html" class="side-link">↗ Reverse DNS</a>
+
+        <p class="side-label">INVESTIGATION</p>
+        <a href="history.html" class="side-link">▤ History</a>
+        <a href="reports.html" class="side-link">▣ PDF Reports</a>
+
+        <div class="sidebar-bottom">
+            <span class="status-dot"></span>
+            IP INTELLIGENCE MODULE
+            <a href="index.html">← Back to Home</a>
+        </div>
+    </aside>
+
+    <main class="dashboard-main">
+        <header class="dash-header">
+            <div>
+                <p class="section-label">INVESTIGATION / NETWORK INTELLIGENCE</p>
+                <h1>IP Intelligence</h1>
+                <p class="dash-subtitle">Investigate publicly available IP address information.</p>
+            </div>
+            <div class="system-status">
+                <span class="status-dot"></span>
+                MODULE READY
+            </div>
+        </header>
+
+        <section class="module-intro-panel">
+            <div class="module-large-icon">⌖</div>
+            <div>
+                <span class="section-label">IP GEOLOCATION ENGINE</span>
+                <h2>IP ADDRESS INVESTIGATION</h2>
+                <p>Explore approximate geolocation and network information of a public IP.</p>
+            </div>
+        </section>
+
+        <section class="analysis-panel">
+            <div class="panel-heading">
+                <h2>Target IP Address</h2>
+                <span>INPUT / 01</span>
+            </div>
+
+            <label for="ipInput">PUBLIC IP ADDRESS</label>
+            <div class="domain-input-row">
+                <input id="ipInput" type="text"
+                    placeholder="8.8.8.8" autocomplete="off">
+                <button id="ipAnalyzeBtn" class="primary-button">
+                    INVESTIGATE IP →
+                </button>
+            </div>
+            <p class="input-hint">Enter a valid public IPv4 address.</p>
+            <p id="ipMessage" class="module-message" aria-live="polite"></p>
+        </section>
+
+        <section class="analysis-panel">
+            <div class="panel-heading">
+                <h2>IP Intelligence Results</h2>
+                <span>OUTPUT / 02</span>
+            </div>
+
+            <div class="ip-result-grid">
+                <div class="result-card">
+                    <span>IP ADDRESS</span>
+                    <strong id="ipAddress">—</strong>
+                </div>
+                <div class="result-card">
+                    <span>COUNTRY</span>
+                    <strong id="ipCountry">—</strong>
+                </div>
+                <div class="result-card">
+                    <span>CITY</span>
+                    <strong id="ipCity">—</strong>
+                </div>
+                <div class="result-card">
+                    <span>REGION</span>
+                    <strong id="ipRegion">—</strong>
+                </div>
+                <div class="result-card">
+                    <span>ISP / ORGANIZATION</span>
+                    <strong id="ipISP">—</strong>
+                </div>
+                <div class="result-card">
+                    <span>TIMEZONE</span>
+                    <strong id="ipTimezone">—</strong>
+                </div>
+                <div class="result-card">
+                    <span>LATITUDE</span>
+                    <strong id="ipLatitude">—</strong>
+                </div>
+                <div class="result-card">
+                    <span>LONGITUDE</span>
+                    <strong id="ipLongitude">—</strong>
+                </div>
+            </div>
+
+            <div class="certificate-details">
+                <h3>Network Information</h3>
+                <div class="detail-row">
+                    <span>Postal Code</span>
+                    <strong id="ipPostal">—</strong>
+                </div>
+                <div class="detail-row">
+                    <span>Organization</span>
+                    <strong id="ipOrganization">—</strong>
+                </div>
+                <div class="detail-row">
+                    <span>Country Code</span>
+                    <strong id="ipCountryCode">—</strong>
+                </div>
+            </div>
+
+            <div id="ipRawDetails" class="dns-details">
+                IP intelligence information will appear here.
+            </div>
+
+            <p class="input-hint">
+                Note: IP geolocation is approximate and does not identify a person's exact location.
+            </p>
+        </section>
+
+        <section class="analysis-panel">
+            <div class="panel-heading">
+                <h2>Evidence & Screenshots</h2>
+                <span>EVIDENCE / 03</span>
+            </div>
+
+            <label for="ipEvidence" class="upload-area">
+                <span class="upload-symbol">＋</span>
+                <strong>UPLOAD IP INVESTIGATION EVIDENCE</strong>
+                <small>Select one or multiple screenshots</small>
+            </label>
+
+            <input id="ipEvidence" type="file" accept="image/*" multiple hidden>
+            <div id="ipEvidencePreview" class="evidence-grid"></div>
+        </section>
+
+        <footer class="dash-footer">
+            SHADOWTRACE OSINT · IP INTELLIGENCE · 2026–2027
+        </footer>
+    </main>
+</div>
+
+<script src="js/ip-intel.js"></script>
+</body>
+</html>

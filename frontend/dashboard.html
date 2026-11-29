@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHADOWTRACE | Command Center</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-body">
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <a href="index.html" class="brand">
+            <span class="brand-symbol">◈</span>
+            <span>
+                <strong>SHADOWTRACE</strong>
+                <small>INTELLIGENCE SYSTEM</small>
+            </span>
+        </a>
+
+        <p class="side-label">MAIN MENU</p>
+
+        <a href="dashboard.html" class="side-link active">▦ Dashboard</a>
+        <a href="domain.html" class="side-link">◎ Domain Analysis</a>
+        <a href="ssl.html" class="side-link">◇ SSL Analysis</a>
+        <a href="whois.html" class="side-link">⌕ WHOIS Lookup</a>
+        <a href="ip-intel.html" class="side-link">⌖ IP Intelligence</a>
+        <a href="subdomains.html" class="side-link">⌘ Subdomain Scanner</a>
+        <a href="reverse-dns.html" class="side-link">↗ Reverse DNS</a>
+
+        <p class="side-label">INVESTIGATION</p>
+
+        <a href="history.html" class="side-link">▤ History</a>
+        <a href="reports.html" class="side-link">▣ PDF Reports</a>
+
+        <div class="sidebar-bottom">
+            <span class="status-dot"></span>
+            SYSTEM INTERFACE READY
+            <a href="index.html">← Back to Home</a>
+        </div>
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dash-header">
+            <div>
+                <p class="section-label">INTELLIGENCE / OVERVIEW</p>
+                <h1>Command Center</h1>
+                <p class="dash-subtitle">Welcome to SHADOWTRACE investigation platform.</p>
+            </div>
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+                PLATFORM ONLINE
+            </div>
+        </header>
+
+        <section class="welcome-panel">
+            <div>
+                <span class="section-label">CYBER INTELLIGENCE PLATFORM</span>
+                <h2>INVESTIGATE. ANALYZE. DISCOVER.</h2>
+                <p>Access dedicated OSINT tools and organize your digital investigations.</p>
+            </div>
+            <a href="domain.html" class="primary-button">START INVESTIGATION →</a>
+        </section>
+
+        <section class="stats-grid">
+
+            <article class="stat-card">
+                <span>TOTAL INVESTIGATIONS</span>
+                <h2 id="totalInvestigations">0</h2>
+                <small>Recorded investigations</small>
+            </article>
+
+            <article class="stat-card">
+                <span>SUCCESSFUL INVESTIGATIONS</span>
+                <h2 id="successfulInvestigations">0</h2>
+                <small>Completed successfully</small>
+            </article>
+
+            <article class="stat-card">
+                <span>FAILED INVESTIGATIONS</span>
+                <h2 id="failedInvestigations">0</h2>
+                <small>Failed or unsuccessful</small>
+            </article>
+
+            <article class="stat-card">
+                <span>CORE MODULES</span>
+                <h2>08</h2>
+                <small>Available platform sections</small>
+            </article>
+
+        </section>
+
+        <section class="dash-section">
+            <div class="dash-section-heading">
+                <div>
+                    <span class="section-label">INVESTIGATION TOOLS</span>
+                    <h2>Intelligence Modules</h2>
+                </div>
+            </div>
+
+            <div class="dash-module-grid">
+
+                <a href="domain.html" class="dash-module-card">
+                    <span>01 / DOMAIN</span>
+                    <h3>◎ Domain Analysis</h3>
+                    <p>Analyze domain and DNS information.</p>
+                    <b>OPEN MODULE →</b>
+                </a>
+
+                <a href="ssl.html" class="dash-module-card">
+                    <span>02 / SECURITY</span>
+                    <h3>◇ SSL Analysis</h3>
+                    <p>Inspect SSL certificate details.</p>
+                    <b>OPEN MODULE →</b>
+                </a>
+
+                <a href="whois.html" class="dash-module-card">
+                    <span>03 / REGISTRATION</span>
+                    <h3>⌕ WHOIS Lookup</h3>
+                    <p>Explore domain registration records.</p>
+                    <b>OPEN MODULE →</b>
+                </a>
+
+                <a href="ip-intel.html" class="dash-module-card">
+                    <span>04 / NETWORK</span>
+                    <h3>⌖ IP Intelligence</h3>
+                    <p>Investigate public IP information.</p>
+                    <b>OPEN MODULE →</b>
+                </a>
+
+                <a href="subdomains.html" class="dash-module-card">
+                    <span>05 / DISCOVERY</span>
+                    <h3>⌘ Subdomain Scanner</h3>
+                    <p>Find common public subdomains.</p>
+                    <b>OPEN MODULE →</b>
+                </a>
+
+                <a href="reverse-dns.html" class="dash-module-card">
+                    <span>06 / DNS</span>
+                    <h3>↗ Reverse DNS</h3>
+                    <p>Resolve IP addresses to hostnames.</p>
+                    <b>OPEN MODULE →</b>
+                </a>
+
+            </div>
+        </section>
+
+        <section class="dash-section">
+            <div class="dash-section-heading">
+                <div>
+                    <span class="section-label">RECENT ACTIVITY</span>
+                    <h2>Investigation History</h2>
+                </div>
+                <a href="history.html" class="view-all">VIEW ALL →</a>
+            </div>
+
+            <div class="activity-panel">
+                <div id="recentActivity">
+                    No recent investigations recorded.
+                </div>
+            </div>
+        </section>
+
+        <footer class="dash-footer">
+            SHADOWTRACE OSINT · CYBER INTELLIGENCE PLATFORM · 2026–2027
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>

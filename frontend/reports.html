@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports Center | SHADOWTRACE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="module-body">
+
+<header class="topbar">
+    <a href="dashboard.html" class="brand">
+        <span class="brand-symbol">S</span>
+        SHADOWTRACE
+    </a>
+    <span class="status-dot">REPORT CENTER</span>
+</header>
+
+<main class="module-container">
+
+    <div class="module-intro-panel">
+        <div class="module-large-icon">▤</div>
+        <div>
+            <p class="section-label">DOCUMENTATION / CASE REPORTS</p>
+            <h1>Reports & Export Center</h1>
+            <p>Generate investigation summaries and export case records.</p>
+        </div>
+    </div>
+
+    <section class="analysis-panel">
+        <div class="panel-heading">
+            <h2>Report Overview</h2>
+            <span class="status-dot">REPORT SYSTEM</span>
+        </div>
+
+        <div class="result-grid">
+            <div class="result-card">
+                <span>Total Investigation Records</span>
+                <strong id="reportTotal">0</strong>
+            </div>
+            <div class="result-card">
+                <span>Report Status</span>
+                <strong id="reportStatus">READY</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="analysis-panel">
+        <div class="panel-heading">
+            <h2>Generate Investigation Report</h2>
+        </div>
+
+        <label for="caseTitle">Investigation Title</label>
+        <input id="caseTitle" type="text"
+            placeholder="Example: Domain Security Investigation">
+
+        <label for="caseTarget">Target Domain / IP</label>
+        <input id="caseTarget" type="text"
+            placeholder="example.com or 8.8.8.8">
+
+        <label for="caseNotes">Investigation Notes</label>
+        <textarea id="caseNotes" rows="5"
+            placeholder="Enter investigation observations and findings..."></textarea>
+
+        <div class="domain-input-row">
+            <button id="generateReport" class="primary-button">
+                GENERATE REPORT
+            </button>
+            <button id="exportHistory" class="primary-button">
+                EXPORT HISTORY CSV
+            </button>
+        </div>
+
+        <p id="reportMessage" class="module-message">
+            Complete the details to generate a report.
+        </p>
+    </section>
+
+    <section class="analysis-panel">
+        <div class="panel-heading">
+            <h2>Report Preview</h2>
+            <span>DOCUMENT PREVIEW</span>
+        </div>
+
+        <div id="reportPreview" class="whois-raw">
+            Your generated investigation report will appear here.
+        </div>
+
+        <button id="printReport" class="primary-button">
+            PRINT / SAVE AS PDF
+        </button>
+    </section>
+
+    <a href="dashboard.html">← Back to Command Center</a>
+
+</main>
+
+<script src="js/reports.js"></script>
+</body>
+</html>

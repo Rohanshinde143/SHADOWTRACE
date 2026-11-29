@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subdomain Scanner | SHADOWTRACE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="module-body">
+
+<header class="topbar">
+    <a href="dashboard.html" class="brand">
+        <span class="brand-symbol">S</span>
+        SHADOWTRACE
+    </a>
+    <span class="status-dot">OSINT MODULE</span>
+</header>
+
+<main class="module-container">
+    <div class="module-intro-panel">
+        <div class="module-large-icon">⌘</div>
+        <div>
+            <p class="section-label">RECONNAISSANCE / DISCOVERY</p>
+            <h1>Subdomain Scanner</h1>
+            <p>Discover potential subdomains associated with a target domain.</p>
+        </div>
+    </div>
+
+    <section class="analysis-panel">
+        <div class="panel-heading">
+            <h2>Target Configuration</h2>
+            <span class="status-dot">READY</span>
+        </div>
+
+        <label for="subdomainInput">Target Domain</label>
+        <div class="domain-input-row">
+            <input id="subdomainInput" type="text"
+                placeholder="example.com">
+            <button id="scanBtn" class="primary-button">SCAN DOMAIN</button>
+        </div>
+        <p id="scanMessage" class="module-message">
+            Enter a domain you are authorized to investigate.
+        </p>
+    </section>
+
+    <section class="analysis-panel">
+        <div class="panel-heading">
+            <h2>Discovery Results</h2>
+            <span id="resultCount">0 FOUND</span>
+        </div>
+
+        <div class="result-grid">
+            <div class="result-card">
+                <span>Total Subdomains</span>
+                <strong id="totalSubdomains">0</strong>
+            </div>
+            <div class="result-card">
+                <span>Resolved Hosts</span>
+                <strong id="resolvedHosts">0</strong>
+            </div>
+        </div>
+
+        <div class="whois-raw">
+            <h3>Discovered Subdomains</h3>
+            <div id="subdomainResults">
+                No scan results available.
+            </div>
+        </div>
+    </section>
+
+    <section class="analysis-panel">
+        <div class="panel-heading">
+            <h2>Evidence & Screenshots</h2>
+            <span>CASE EVIDENCE</span>
+        </div>
+        <div class="upload-area">
+            <input type="file" id="evidenceInput" accept="image/*" multiple>
+            <p>Upload screenshots of your investigation</p>
+        </div>
+        <div id="evidencePreview" class="evidence-grid"></div>
+    </section>
+
+    <a href="dashboard.html">← Back to Command Center</a>
+</main>
+
+<script src="js/subdomains.js"></script>
+</body>
+</html>

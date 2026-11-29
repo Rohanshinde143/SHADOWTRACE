@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investigation History | SHADOWTRACE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="module-body">
+
+<header class="topbar">
+    <a href="dashboard.html" class="brand">
+        <span class="brand-symbol">S</span>
+        SHADOWTRACE
+    </a>
+    <span class="status-dot">INVESTIGATION LOGS</span>
+</header>
+
+<main class="module-container">
+
+    <div class="module-intro-panel">
+        <div class="module-large-icon">◷</div>
+        <div>
+            <p class="section-label">CASE MANAGEMENT / ACTIVITY</p>
+            <h1>Investigation History</h1>
+            <p>Review previous OSINT investigations and activity records.</p>
+        </div>
+    </div>
+
+    <section class="analysis-panel">
+        <div class="panel-heading">
+            <h2>Investigation Overview</h2>
+            <span class="status-dot">ACTIVITY MONITOR</span>
+        </div>
+
+        <div class="result-grid">
+            <div class="result-card">
+                <span>Total Investigations</span>
+                <strong id="historyTotal">0</strong>
+            </div>
+
+            <div class="result-card">
+                <span>Successful Investigations</span>
+                <strong id="historySuccess">0</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="analysis-panel">
+        <div class="panel-heading">
+            <h2>Investigation Records</h2>
+            <button id="refreshHistory" class="primary-button">
+                REFRESH
+            </button>
+        </div>
+
+        <div class="domain-input-row">
+            <input type="text" id="historySearch"
+                placeholder="Search domain, IP or module...">
+            <button id="clearHistory" class="primary-button">
+                CLEAR HISTORY
+            </button>
+        </div>
+
+        <div class="history-table-wrapper">
+            <table class="history-table">
+                <thead>
+                    <tr>
+                        <th>MODULE</th>
+                        <th>TARGET</th>
+                        <th>STATUS</th>
+                        <th>DATE & TIME</th>
+                    </tr>
+                </thead>
+                <tbody id="historyTableBody">
+                    <tr>
+                        <td colspan="4">Loading investigation records...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p id="historyMessage" class="module-message">
+            Investigation history is stored locally in this browser.
+        </p>
+    </section>
+
+    <a href="dashboard.html">← Back to Command Center</a>
+
+</main>
+
+<script src="js/history.js"></script>
+</body>
+</html>
